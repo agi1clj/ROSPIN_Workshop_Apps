@@ -9,6 +9,8 @@ See how healthy the vegetation is in four Romanian regions, from **Sentinel-2** 
 
 ![The app: satellite map and NDVI time series](docs/app.png)
 
+> **Start here:** the step-by-step tutorial for both repositories (Apps and Infra) is the [walkthrough](https://github.com/agi1clj/ROSPIN_Workshop_Infra/blob/main/docs/walkthrough.md). It takes you from a laptop to a running app on Azure.
+
 This is the **Apps** repository of the cloud workshop (ROSPIN Space Talks), usable on its own. Its companion is [ROSPIN_Workshop_Infra](https://github.com/agi1clj/ROSPIN_Workshop_Infra), which has the Terraform and the step-by-step walkthrough. Both are GitHub template repositories.
 
 Data needs no account or API key. The default *Sample* source is instant and works offline. *Live Sentinel-2* reads real satellite files and takes about a minute.
